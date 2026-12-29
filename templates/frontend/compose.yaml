@@ -1,0 +1,13 @@
+services:
+  frontend:
+    build: .
+    init: true
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-4321}:4321"
+    volumes:
+      - ./src:/app/src:ro
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4321/').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 30

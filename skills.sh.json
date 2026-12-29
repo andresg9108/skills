@@ -1,0 +1,9 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "paths": [
+    "./ag-agent-workflow",
+    "./ag-astro-frontend",
+    "./ag-opencode-maintenance",
+    "./ag-php-backend"
+  ]
+}

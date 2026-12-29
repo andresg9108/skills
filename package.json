@@ -1,0 +1,34 @@
+{
+  "name": "ag-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Install Agent Skills from andresg9108/skills by group",
+  "type": "module",
+  "bin": {
+    "ag-skills": "bin/ag-skills.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin/ag-skills.js",
+    "templates",
+    "docs",
+    "skills.sh.json",
+    "ag-agent-workflow",
+    "ag-astro-frontend",
+    "ag-opencode-maintenance",
+    "ag-php-backend"
+  ],
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "dependencies": {
+    "skills": "1.13.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andresg9108/skills.git"
+  },
+  "license": "MIT"
+}

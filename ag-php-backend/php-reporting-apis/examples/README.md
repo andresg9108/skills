@@ -1,0 +1,5 @@
+# Fictional inventory queries and export
+
+Run `php queries.php` on PHP 8.3+ for sample search, detail, report and indicator JSON from an already authorized inventory dataset; no packages required. In a real endpoint, authorize the caller before querying and apply record visibility to the query before filtering, counting, or exposing records. Fixture request shapes: search `?q=pen`, detail `?id=1`, report `?page=1`; the indicator needs no filter. Report setup can expose the default page and labels independently. Keep missing detail distinct from empty search results.
+
+To generate an XLSX in a scratch directory, copy `export.php`, run `composer require phpoffice/phpspreadsheet:^5`, then `php export.php > inventory.xlsx`. Composer checks the required PHP extensions. The output contains a header and a sample row; the item beginning with `=` is literal text. In an HTTP export, authorize first, generate successfully before sending headers, then return `Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet` and `Content-Disposition: attachment; filename="inventory.xlsx"`. Do not print JSON or diagnostics into workbook bytes.

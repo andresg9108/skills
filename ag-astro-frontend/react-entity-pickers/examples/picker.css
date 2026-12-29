@@ -1,0 +1,8 @@
+.inventory-picker:modal {
+  overscroll-behavior: contain;
+}
+
+.inventory-picker::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
